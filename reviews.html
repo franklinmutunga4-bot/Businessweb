@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews | Breeze Lux</title>
+  <style>
+    :root {
+      --bg: #574d50;
+      --navy: #0b2545;
+      --aqua: #7fd8d0;
+      --white: #ffffff;
+      --text-dark: #3a3335;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f1f2;
+      color: var(--text-dark);
+      min-height: 100vh;
+    }
+    footer {
+      text-align: center;
+      padding: 1.3rem 1rem 2rem;
+      color: #6b6265;
+      font-size: 0.8rem;
+    }
+  </style>
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="sections.css">
+</head>
+<body class="has-fixed-header">
+  <header class="site-header">
+
+  <div class="top-bar">
+    <div class="contact-wrap">
+      <input type="checkbox" id="contact-toggle" class="menu-toggle">
+      <label for="contact-toggle" class="top-contact">
+        <svg viewBox="0 0 24 24">
+          <rect x="2" y="5" width="20" height="14" rx="2"/>
+          <polyline points="2,6 12,13 22,6"/>
+        </svg>
+        <span data-sw="Wasiliana">Contact</span>
+      </label>
+
+      <div class="contact-menu">
+        <a href="https://wa.me/254758966762" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/>
+            <path d="M8.5 9.5c.3 2 2 4.2 4.2 5.2l1.3-1.3 1.8.8-.6 1.6c-.3.6-1 .8-1.6.6-3.2-1-5.8-3.6-6.4-6.8-.2-.6 0-1.3.6-1.6l1.6-.6.8 1.8-1.7 1.3z"/>
+          </svg>
+          WhatsApp
+        </a>
+        <a href="tg://resolve?phone=254758966762">
+          <svg viewBox="0 0 24 24">
+            <path d="M21.5 4.5L2.8 11.7c-.8.3-.8 1.1 0 1.4l4.6 1.4 1.8 5.5c.2.6.9.8 1.4.4l2.6-2.1 4.8 3.5c.6.4 1.3.1 1.5-.6L23 5.7c.2-.8-.5-1.4-1.5-1.2z"/>
+          </svg>
+          Telegram
+        </a>
+        <a href="https://www.facebook.com/yourpage" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24">
+            <path d="M14 8V6c0-.8.4-1.2 1.2-1.2H17V2h-2.8C11.4 2 10 3.5 10 6v2H8v3h2v11h4V11h2.6l.4-3H14z"/>
+          </svg>
+          Facebook
+        </a>
+        <a href="mailto:franklinmutunga4@gmail.com">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/>
+          </svg>
+          <span data-sw="Barua pepe">Email</span>
+        </a>
+        <a href="tel:+254758966762">
+          <svg viewBox="0 0 24 24">
+            <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/>
+          </svg>
+          <span data-sw="Piga Simu">Call Us</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="lang-wrap">
+      <input type="checkbox" id="lang-toggle" class="menu-toggle">
+      <label for="lang-toggle" class="lang-trigger">
+        <svg class="lang-icon" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"/>
+          <ellipse cx="12" cy="12" rx="4" ry="10"/>
+          <line x1="2" y1="12" x2="22" y2="12"/>
+        </svg>
+        <span class="lang-current">English (UK)</span>
+        <svg class="lang-arrow" viewBox="0 0 24 24">
+          <polyline points="6,9 12,15 18,9"/>
+        </svg>
+      </label>
+
+      <div class="lang-menu">
+        <a href="#" data-lang="English (UK)">English (UK)</a>
+        <a href="#" data-lang="English (US)">English (US)</a>
+        <a href="#" data-lang="Swahili">Swahili</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-bar">
+    <label for="menu-toggle" class="menu-icon" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <a href="index.html" class="logo">Breeze Lux</a>
+
+    <div class="main-icons">
+      <label for="search-toggle" class="icon-btn" aria-label="Search">
+        <svg viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7"/>
+          <line x1="16.5" y1="16.5" x2="22" y2="22"/>
+        </svg>
+      </label>
+      <label for="account-toggle" class="icon-btn" aria-label="Account">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/>
+        </svg>
+      </label>
+    </div>
+  </div>
+
+  <input type="checkbox" id="search-toggle" class="menu-toggle">
+  <div class="search-panel">
+    <input type="search" class="search-input" placeholder="Search services, prices, FAQs..." data-sw-placeholder="Tafuta huduma, bei, maswali..." aria-label="Search">
+  </div>
+
+  <input type="checkbox" id="account-toggle" class="menu-toggle">
+  <div class="account-panel">
+    <p class="account-title" data-sw="Karibu Breeze Lux">Welcome to Breeze Lux</p>
+    <a href="#account" class="account-btn account-primary" data-sw="Ingia">Log In</a>
+    <a href="#account" class="account-btn" data-sw="Fungua Akaunti">Create Account</a>
+    <a href="#orders" class="account-link" data-sw="Fuatilia Oda Yako">Track an Order</a>
+  </div>
+
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
+  <nav class="mobile-menu">
+    <a href="index.html" data-sw="Nyumbani">Home</a>
+    <a href="index.html#services" data-sw="Huduma">Services</a>
+    <a href="index.html#pricing" data-sw="Bei">Pricing</a>
+    <a href="how-it-works.html" data-sw="Jinsi Inavyofanya Kazi">How It Works</a>
+    <a href="reviews.html" data-sw="Maoni">Reviews</a>
+    <a href="index.html#faq" data-sw="Maswali">FAQ</a>
+    <a href="feedback.html" data-sw="Maoni na Malalamiko">Feedback</a>
+    <a href="booking.html" class="mobile-book" data-sw="Omba Kuchukuliwa">Book a Pickup</a>
+  </nav>
+
+</header>
+
+  <main class="reviews-page">
+    <span class="reviews-eyebrow" data-sw="Maoni ya wateja">Reviews</span>
+    <h1 data-sw="Wateja wetu wanasema nini">What our customers say</h1>
+    <p class="reviews-intro" data-sw="Maoni halisi kutoka kwa watu wanaotuamini na nguo zao.">Honest feedback from people who trust us with their clothes.</p>
+
+    <div class="review-grid">
+      <!-- SAMPLE REVIEWS: replace the quotes and names with real customer reviews -->
+      <article class="review-card">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="review-quote" data-sw="Nguo zangu zilirudi safi na zikiwa nadhifu kabisa. Kuchukua na kurudisha kulikuwa rahisi sana.">My clothes came back clean and neatly pressed. Pickup and delivery were very easy.</p>
+        <p class="review-meta"><strong>Customer name</strong> · <span data-sw="Mtaa wa mteja">Customer area</span></p>
+      </article>
+
+      <article class="review-card">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="review-quote" data-sw="Nilipeleka suti yangu kwa kusafisha kikavu, ikarudi ikiwa mpya. Wanajua kutunza vitambaa maridadi.">I sent my suit for dry cleaning and it came back looking new. They really know how to care for delicate fabrics.</p>
+        <p class="review-meta"><strong>Customer name</strong> · <span data-sw="Mtaa wa mteja">Customer area</span></p>
+      </article>
+
+      <article class="review-card">
+        <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+        <p class="review-quote" data-sw="Huduma nzuri na ya haraka. Ningependa tu kupata muda maalum wa kuchukuliwa mapema zaidi.">Good and fast service. I would just like earlier pickup time slots.</p>
+        <p class="review-meta"><strong>Customer name</strong> · <span data-sw="Mtaa wa mteja">Customer area</span></p>
+      </article>
+    </div>
+
+    <div class="reviews-cta">
+      <a href="booking.html" data-sw="Omba Kuchukuliwa">Book a Pickup</a>
+    </div>
+  </main>
+
+  <footer>© <span id="year"></span> Breeze Lux. All rights reserved.</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="header.js"></script>
+</body>
+</html>
